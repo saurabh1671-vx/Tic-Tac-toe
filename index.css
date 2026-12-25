@@ -1,0 +1,91 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-color: rgb(146, 212, 212);
+    text-align: center;
+}
+.container{
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 55vmin;
+    width: 55vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 15vmin;
+    width: 15vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 16px  rgba(0,0,0,0.9);
+    font-size: 8vmin;
+    color: blueviolet;
+    background-color: goldenrod;
+
+}
+#Reset-btn{
+    padding: 0.8rem;
+    font-size: 1rem;
+    background-color: rgb(163, 163, 235);
+    border-radius: 1rem;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+  
+}
+#new-btn{
+    padding: 0.6rem;
+    margin-top: 0.1rem;
+    font-size: 1rem;
+    background-color: rgb(154, 154, 237);
+    border-radius: 1rem;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+}
+#msg{
+    color: rgb(235, 137, 9);
+    font-size: 4vmin;
+    
+}
+.msg-container{
+    height: 6vmin;
+}
+.hide {
+    display: none;
+}
+
+.controls {
+    margin: 0.2rem;
+}
+
+#mode-toggle {
+    padding: 0.2rem 0.5rem;
+    font-size: 1rem;
+    margin-top: 0.1rem;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#mode-toggle:hover {
+    background-color: #45a049;
+}
+
+#mode-display {
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 0.1rem;
+}
